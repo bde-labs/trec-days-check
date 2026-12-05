@@ -1,0 +1,19 @@
+[
+ {"section":"(a)(1)","name":"New Year's Day","rule":"fixed","month":1,"day":1,"included_in_trec_20_19":true},
+ {"section":"(a)(2)","name":"Martin Luther King Jr. Day","rule":"nth_weekday","month":1,"weekday":0,"nth":3,"included_in_trec_20_19":true},
+ {"section":"(a)(3)","name":"Presidents' Day","rule":"nth_weekday","month":2,"weekday":0,"nth":3,"included_in_trec_20_19":true},
+ {"section":"(a)(4)","name":"Memorial Day","rule":"last_weekday","month":5,"weekday":0,"included_in_trec_20_19":true},
+ {"section":"(a)(5)","name":"Independence Day","rule":"fixed","month":7,"day":4,"included_in_trec_20_19":true},
+ {"section":"(a)(6)","name":"Labor Day","rule":"nth_weekday","month":9,"weekday":0,"nth":1,"included_in_trec_20_19":true},
+ {"section":"(a)(7)","name":"Veterans Day","rule":"fixed","month":11,"day":11,"included_in_trec_20_19":true},
+ {"section":"(a)(8)","name":"Thanksgiving Day","rule":"nth_weekday","month":11,"weekday":3,"nth":4,"included_in_trec_20_19":true},
+ {"section":"(a)(9)","name":"Christmas Day","rule":"fixed","month":12,"day":25,"included_in_trec_20_19":true},
+ {"section":"(b)(1)","name":"Confederate Heroes Day","rule":"fixed","month":1,"day":19,"included_in_trec_20_19":false},
+ {"section":"(b)(2)","name":"Texas Independence Day","rule":"fixed","month":3,"day":2,"included_in_trec_20_19":false},
+ {"section":"(b)(3)","name":"San Jacinto Day","rule":"fixed","month":4,"day":21,"included_in_trec_20_19":false},
+ {"section":"(b)(4)","name":"Emancipation Day in Texas","rule":"fixed","month":6,"day":19,"included_in_trec_20_19":true},
+ {"section":"(b)(5)","name":"Lyndon Baines Johnson Day","rule":"fixed","month":8,"day":27,"included_in_trec_20_19":false},
+ {"section":"(b)(6)","name":"Friday after Thanksgiving","rule":"day_after_nth_weekday","month":11,"weekday":3,"nth":4,"included_in_trec_20_19":true},
+ {"section":"(b)(7)","name":"Christmas Eve","rule":"fixed","month":12,"day":24,"included_in_trec_20_19":false},
+ {"section":"(b)(8)","name":"Day after Christmas","rule":"fixed","month":12,"day":26,"included_in_trec_20_19":false}
+]
