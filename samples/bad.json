@@ -1,0 +1,11 @@
+{"contracts":[
+ {"id":"money-stated","effective_date":"2026-12-01","stated":{"earnest_money_last_day":"2026-12-05"}},
+ {"id":"option-stated","effective_date":"2026-12-01","option_days":10,"option_fee_amount":"1","events":[{"type":"option_fee_delivered","on":"2026-12-04"}],"stated":{"option_last_day":"2026-12-12"}},
+ {"id":"earnest-late","effective_date":"2026-12-01","events":[{"type":"earnest_money_delivered","on":"2026-12-05"}]},
+ {"id":"fee-late","effective_date":"2026-12-01","events":[{"type":"option_fee_delivered","on":"2026-12-05"}]},
+ {"id":"additional-late","effective_date":"2026-12-01","additional_earnest_money_days":3,"events":[{"type":"additional_earnest_money_delivered","on":"2026-12-05"}]},
+ {"id":"notice-time","effective_date":"2026-12-01","option_days":10,"option_fee_amount":"1","events":[{"type":"option_fee_delivered","on":"2026-12-04"},{"type":"termination_notice","on":"2026-12-11","at":"17:01"}]},
+ {"id":"notice-date","effective_date":"2026-12-01","option_days":10,"option_fee_amount":"1","events":[{"type":"option_fee_delivered","on":"2026-12-04"},{"type":"termination_notice","on":"2026-12-12","at":"09:00"}]},
+ {"id":"zero-stated","effective_date":"2026-12-01","option_days":0,"stated":{"option_last_day":"2026-12-01"}},
+ {"id":"zero-notice","effective_date":"2026-12-01","option_days":0,"events":[{"type":"termination_notice","on":"2026-12-01","at":"17:00"}]}
+]}
